@@ -1,0 +1,8 @@
+MOVIE PRICE INTELLIGENCE v2 — START HERE
+
+1) This is the next version of the prototype: Streamlit web UI + FastAPI + persistent database layer + chronological model validation.
+2) It does NOT connect to live cinema platforms. Use authorised CSV observations until official provider access is granted.
+3) Read README.md first.
+4) On a laptop: install requirements, copy .env.example to .env, then run `streamlit run app.py`.
+5) For API: run `uvicorn api:app --reload`.
+6) For your Android phone, easiest route to edit/deploy is GitHub + Streamlit Community Cloud. You will need to upload the project to a GitHub repository; do not paste secrets into GitHub.
